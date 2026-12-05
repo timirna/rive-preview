@@ -153,7 +153,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
     <h1>Rive animation previews</h1>
     <p class="lede">Each project below is the real <code>.riv</code> file running in the same Rive runtime an iOS, Android, Flutter, React Native or web app uses. Open one to play its states and drive its state machine.</p>
     <ul class="facts">
-      <li><b>6</b>live projects</li>
+      <li><b>7</b>live projects</li>
       <li><b>25+</b>animations &amp; states</li>
       <li><b>1</b>runtime for every platform</li>
     </ul>
@@ -214,6 +214,12 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
   ].map(function(k){ return { label:k[0], src:'riv/koala/'+k[1], artboard:k[2], animation:k[3] }; });
 
   var PROJECTS = [
+    {
+      id:'stretch-cat', c:'#e0875a', title:'Stretching Cat', tag:'Bone rig · idle + tap to stretch',
+      desc:'A hand-drawn pencil cat with a bone rig: it sits and breathes, blinks and flicks its tail, then rises into a full play-bow stretch and settles back down.',
+      hint:'Press Stretch or tap the cat. It stretches, holds the pose, then sits back into its idle loop.',
+      variants:[{ src:'riv/stretch-cat.riv', artboard:'Cat', stateMachine:'State Machine 1' }]
+    },
     {
       id:'cat', c:'#14b8a6', title:'Silver Tabby Cat', tag:'Character rig · gaze tracking',
       desc:'A bone-rigged cat with breathing, automatic blinks and eyes that follow your pointer or finger.',
